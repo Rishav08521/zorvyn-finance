@@ -257,19 +257,10 @@ export default function App() {
         </div>
       </main>
       {/* Footer / Copyright Section */}
+      {/* Simple Professional Footer */}
       <footer className="mt-20 pb-10 border-t dark:border-slate-800 pt-8 text-center px-4">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-sm">
-          <p>© 2026 <span className="font-bold text-blue-600">Rishav Kumar</span>. All rights reserved.</p>
-          <div className="flex items-center gap-6">
-            <span className="hover:text-blue-500 cursor-default transition-colors">Frontend Intern Assignment</span>
-            <span className="h-1 w-1 bg-slate-300 rounded-full hidden md:block"></span>
-            <span className="hover:text-blue-500 cursor-default transition-colors">Built for Zorvyn FinTech</span>
-          </div>
-        </div>
-        
-        {/* Simple "No-Copy" Warning for recruiters to see your attention to detail */}
-        <p className="text-[10px] uppercase tracking-widest text-slate-300 dark:text-slate-600 mt-4 font-bold">
-          Private Property • Unauthorized Duplication Prohibited
+        <p className="text-slate-400 text-sm font-medium tracking-wide">
+          © 2026 <span className="text-blue-600 dark:text-blue-400 font-bold">Zorvyn FinTech</span>. All rights reserved.
         </p>
       </footer>
     </div>
