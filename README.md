@@ -1,16 +1,31 @@
-# React + Vite
+# Zorvyn Finance Dashboard UI 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance Finance Dashboard built as part of the Frontend Developer Intern assignment for **Zorvyn FinTech Pvt. Ltd.** This project focuses on clean UI/UX, responsive design, and robust state management.
 
-Currently, two official plugins are available:
+## 🌟 Key Features
+- **Comprehensive Overview:** Summary cards for Total Balance, Income, and Expenses.
+- **Dynamic Visualizations:** - **Balance Trend:** An area chart showing financial movement over time.
+  - **Spending Insights:** A categorical breakdown of expenses using a pie chart.
+- **Advanced Transactions Ledger:**
+  - Full list view with Date, Category, and Type.
+  - **Real-time Search:** Filter transactions by name instantly.
+  - **Categorical Filtering:** Filter by Income or Expense types.
+- **Simulated RBAC (Role-Based Access Control):**
+  - **Admin Mode:** Full access to add and delete transactions.
+  - **Viewer Mode:** Read-only access with restricted UI elements.
+- **Dark Mode Support:** Smooth transition between light and dark themes.
+- **Data Persistence:** Uses `localStorage` to keep your data safe even after a page refresh.
+- **Export Functionality:** Export your transaction ledger as a JSON file.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Framework:** React.js (Vite)
+- **Styling:** Tailwind CSS (v4)
+- **Icons:** Lucide-React
+- **Charts:** Recharts
+- **State Management:** React Hooks (`useState`, `useEffect`, `useMemo`)
 
-## React Compiler
+## ⚙️ Setup & Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Rishav08521/zorvyn-finance.git](https://github.com/Rishav08521/zorvyn-finance.git)
